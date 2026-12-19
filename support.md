@@ -17,7 +17,7 @@ Email us at **[gwin.apps@gmail.com](mailto:gwin.apps@gmail.com)** and we'll get 
 Open Wobble Kids, go to the paywall screen (tap any locked category), and tap **Restore Purchase**. This re-checks your purchase with the App Store or Google Play and unlocks the Family Pass on this device.
 
 **How do I delete my child's profile or account?**
-Go to **Settings** in the app (PIN-protected) to manage or delete child profiles. To delete your entire account, email us at the address above and we'll take care of it within 30 days.
+Go to **Settings** in the app (PIN-protected) to manage or delete child profiles. To delete your entire account, open **Settings > Account > Delete Account** in the app. This removes your account, child profiles, scores and achievements right away. If you can't get into the app, email us at the address above and we'll delete it within 30 days.
 
 **Does Wobble Kids show ads or track my child?**
 No. Wobble Kids has no advertising and no analytics or tracking SDKs of any kind. See our [Privacy Policy](/wobble-legal/privacy-policy/) for full details.

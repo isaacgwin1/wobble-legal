@@ -6,7 +6,7 @@ permalink: /terms-of-service/
 # Terms of Service for Wobble Kids
 
 **Effective Date:** August 29, 2026
-**Last Updated:** August 29, 2026
+**Last Updated:** December 18, 2026
 
 Please read these Terms of Service ("Terms") carefully before using Wobble Kids ("the App"), operated by Isaac Gwin ("we," "our," or "us").
 
@@ -80,7 +80,7 @@ We do not process refunds directly.
 
 We may suspend or terminate your access to Wobble Kids at any time for violation of these Terms or conduct we determine is harmful to other users or to us. Upon termination, your license to use the App is revoked and we may delete your account and associated data after a reasonable notice period.
 
-You may stop using the App at any time by deleting it and, if you wish, requesting account deletion by contacting us.
+You may stop using the App at any time. To delete your account, use **Settings > Account > Delete Account** in the App, or contact us.
 
 ---
 
