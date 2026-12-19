@@ -6,7 +6,7 @@ permalink: /privacy-policy/
 # Privacy Policy for Wobble Kids
 
 **Effective Date:** August 29, 2026
-**Last Updated:** August 29, 2026
+**Last Updated:** December 18, 2026
 
 Isaac Gwin ("we," "our," or "us") built Wobble Kids as an educational game app for children. This Privacy Policy explains how we collect, use, and protect information when you use Wobble Kids.
 
@@ -86,11 +86,11 @@ No analytics, advertising, or tracking SDKs are used in Wobble Kids.
 
 ## 5. Data Retention
 
-- **Account and child profile data:** Retained while your account is active. Deleted within 30 days of a request to delete your account.
+- **Account and child profile data:** Retained while your account is active. Deleting your account in the app removes it right away; a request by email is completed within 30 days.
 - **Scores and achievements:** Retained while the associated child profile exists, so progress carries forward between sessions.
 - **Purchase records:** Retained by RevenueCat and Apple/Google as required to support purchase restoration and their own legal obligations.
 
-To request deletion of your account or a child profile, contact us at gwin.apps@gmail.com.
+You can delete your account at any time in the app under **Settings > Account > Delete Account**, which removes your account, child profiles, scores and achievements immediately. Child profiles can be removed one at a time in **Settings**. You can also ask us to delete your data by emailing gwin.apps@gmail.com.
 
 ---
 
@@ -145,7 +145,7 @@ Wobble Kids is designed for use by children under 13, and we comply with the Chi
   - Request deletion of your child's profile and associated data
   - Refuse to permit any further collection of your child's data by deleting the profile or account
 
-To review, delete, or ask questions about your child's data, contact us at gwin.apps@gmail.com.
+To delete your child's data, remove the profile or delete your account in the app's Settings. To review it or ask questions, contact us at gwin.apps@gmail.com.
 
 ---
 
